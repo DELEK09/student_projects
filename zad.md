@@ -14,12 +14,12 @@ Najważniejsze podzespoły:
 |RAM|Kingston|
 ## Zdjęcie komputera
 ---
-![komputer](https://picsum.photos/200/300)
+![komputer](https://picsum.photos/500/200)
 ## Przydatne strony
 - [Google](https://google.com)
 - [Wikipedia](https://en.wikipedia.org)
 ## Ważna informacja
 > Dobry komputer to podstawa!
 ---
-**Markdown jest świetny!**
+**Markdown jest świetny!**\
 *To przykład kursywy.*
