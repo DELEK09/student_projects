@@ -12,3 +12,14 @@ Najważniejsze podzespoły:
 |Procesor|Intel|
 |Karta Graficzna|Nvidia|
 |RAM|Kingston|
+## Zdjęcie komputera
+---
+![komputer](https://picsum.photos/200/300)
+## Przydatne strony
+- [Google](https://google.com)
+- [Wikipedia](https://en.wikipedia.org)
+## Ważna informacja
+> Dobry komputer to podstawa!
+---
+**Markdown jest świetny!**
+*To przykład kursywy.*
